@@ -1,0 +1,153 @@
+
+.history-container {
+    min-height: 100vh;
+    padding: 45px 50px;
+    background: #f8fafc;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    color: #1e293b;
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.history-header h1 {
+    font-size: 34px;
+    font-weight: 750;
+    color: #0f172a;
+}
+
+.history-header p {
+    color: #64748b;
+    margin-top: 9px;
+}
+
+.history-back {
+    text-decoration: none;
+    background: #4f46e5;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.history-back:hover {
+    background: #4338ca;
+}
+
+.history-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.history-card {
+    background: white;
+    padding: 26px;
+    border-radius: 15px;
+    border: 1px solid #e8edf5;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.03);
+    transition: 0.25s;
+}
+
+.history-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(15, 23, 42, 0.07);
+}
+
+.history-card h2 {
+    color: #0f172a;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.history-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.history-badge {
+    padding: 7px 12px;
+    border-radius: 7px;
+    background: #eef2ff;
+    color: #4f46e5;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.history-status {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.history-status.completed {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.history-status.progress {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.history-score {
+    font-size: 25px;
+    font-weight: 750;
+    color: #4f46e5;
+    margin: 15px 0;
+}
+
+.history-date {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.history-details-btn {
+    display: inline-block;
+    padding: 11px 18px;
+    background: #4f46e5;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.history-details-btn:hover {
+    background: #4338ca;
+}
+
+@media (max-width: 800px) {
+    .history-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .history-container {
+        padding: 25px 18px;
+    }
+
+    .history-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .history-header h1 {
+        font-size: 28px;
+    }
+}

@@ -1,0 +1,146 @@
+
+/* INTERVIEW SETUP PAGE */
+
+.interview-setup {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 75px 20px;
+  text-align: center;
+  box-sizing: border-box;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  color: #1e293b;
+}
+
+/* PAGE HEADING */
+
+.interview-setup h1 {
+  color: #0f172a;
+  font-size: 38px;
+  font-weight: 750;
+  letter-spacing: -1px;
+  margin: 0 0 14px;
+}
+
+.interview-setup > p {
+  color: #64748b;
+  font-size: 16px;
+  margin-bottom: 45px;
+}
+
+/* SETUP CARD */
+
+.setup-card {
+  background: white;
+  width: 100%;
+  max-width: 520px;
+  margin: auto;
+  padding: 42px;
+  border-radius: 20px;
+  border: 1px solid #e8edf5;
+  box-shadow: 0 10px 35px rgba(15, 23, 42, 0.05);
+  text-align: left;
+  box-sizing: border-box;
+  transition: box-shadow 0.3s ease;
+}
+
+.setup-card:hover {
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
+}
+
+/* LABELS */
+
+.setup-card label {
+  display: block;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 650;
+  margin: 23px 0 11px;
+}
+
+/* DROPDOWNS */
+
+.setup-card select {
+  display: block;
+  width: 100%;
+  height: 52px;
+  padding: 0 15px;
+  border: 1px solid #dbe2ea;
+  border-radius: 10px;
+  font-size: 15px;
+  background: #f8fafc;
+  color: #334155;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.setup-card select:hover {
+  border-color: #a5b4fc;
+}
+
+.setup-card select:focus {
+  outline: none;
+  border-color: #6366f1;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+/* START BUTTON */
+
+.setup-card button {
+  display: block;
+  width: 100%;
+  margin-top: 35px;
+  padding: 16px;
+  border: none;
+  border-radius: 11px;
+  background: linear-gradient(120deg, #4f46e5, #7c3aed);
+  color: white;
+  font-size: 16px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 5px 15px rgba(79, 70, 229, 0.18);
+}
+
+.setup-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 20px rgba(79, 70, 229, 0.25);
+}
+
+.setup-card button:active {
+  transform: translateY(0);
+}
+
+.setup-card button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+  .interview-setup {
+    padding: 50px 16px;
+  }
+
+  .interview-setup h1 {
+    font-size: 29px;
+  }
+
+  .interview-setup > p {
+    font-size: 14px;
+    margin-bottom: 30px;
+  }
+
+  .setup-card {
+    padding: 28px 22px;
+    border-radius: 15px;
+  }
+
+  .setup-card select {
+    height: 48px;
+  }
+}

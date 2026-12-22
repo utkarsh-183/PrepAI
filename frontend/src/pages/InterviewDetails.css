@@ -1,0 +1,126 @@
+
+.details-container {
+    min-height: 100vh;
+    padding: 45px 50px;
+    background: #f8fafc;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    color: #1e293b;
+}
+
+.details-header {
+    margin-bottom: 30px;
+}
+
+.details-header h1 {
+    font-size: 34px;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.details-header p {
+    color: #64748b;
+}
+
+.details-summary {
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: white;
+    padding: 30px;
+    border-radius: 18px;
+    margin-bottom: 35px;
+    box-shadow: 0 10px 25px rgba(79, 70, 229, 0.15);
+}
+
+.details-summary h2 {
+    font-size: 26px;
+    margin-bottom: 18px;
+}
+
+.details-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.details-meta p {
+    font-size: 14px;
+}
+
+.details-section-title {
+    font-size: 25px;
+    color: #0f172a;
+    margin-bottom: 22px;
+}
+
+.question-card {
+    background: white;
+    padding: 27px;
+    border-radius: 15px;
+    border: 1px solid #e8edf5;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.03);
+}
+
+.question-card h3 {
+    color: #4f46e5;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.question-text {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+    color: #334155;
+}
+
+.answer-box {
+    background: #f8fafc;
+    padding: 18px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
+
+.answer-box h4,
+.feedback-box h4 {
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.answer-box p,
+.feedback-box p {
+    color: #475569;
+    line-height: 1.7;
+}
+
+.feedback-box {
+    background: #eef2ff;
+    padding: 18px;
+    border-radius: 10px;
+    border-left: 4px solid #4f46e5;
+}
+
+.ai-score {
+    color: #4f46e5;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 600px) {
+    .details-container {
+        padding: 25px 18px;
+    }
+
+    .details-header h1 {
+        font-size: 27px;
+    }
+
+    .details-summary {
+        padding: 22px;
+    }
+
+    .details-meta {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
